@@ -22,7 +22,8 @@ query_filters: []
 device_query_filters:
   - has_primary_ip: "true"
 
-flatten_custom_fields: truelters:
+flatten_custom_fields: true
+lters:
   - has_primary_ip: "true"
 
 flatten_custom_fields: true
