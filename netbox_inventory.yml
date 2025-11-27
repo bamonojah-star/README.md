@@ -1,7 +1,7 @@
 plugin: netbox.netbox.nb_inventory
 
-api_endpoint: "YOUR_NETBOX_API_URL"
-token: "YOUR_NETBOX_API_TOKEN"
+api_endpoint: "http://192.168.5.16:4000/"
+token: "54a7101f391f65e34c23c39a05ac224351315fd3"
 
 validate_certs: false
 config_context: true
